@@ -1,0 +1,6 @@
+[EmbedSettings]
+embed-application/toml=false
+embed-application/x-msdownload=false
+embed-application/x-shellscript=false
+embed-text/css=false
+embed-text/plain=false

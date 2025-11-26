@@ -1,0 +1,28 @@
+[Added Associations]
+application/json=org.kde.kate.desktop;org.kde.kwrite.desktop;
+application/toml=kate-8.desktop;
+application/x-desktop=kitty-3.desktop;
+application/x-executable=kate.desktop;
+application/x-msdownload=wine.desktop;portproton.desktop;ru.linux_gaming.PortProton.desktop;
+application/x-shellscript=org.kde.kate.desktop;kitty-3.desktop;kitty-2.desktop;
+application/x-zerosize=org.kde.kwrite.desktop;
+text/css=org.kde.kwrite.desktop;kate-3.desktop;
+text/plain=org.kde.kwrite.desktop;org.kde.kate.desktop;nano.desktop;kate-7.desktop;kate-6.desktop;kate-5.desktop;kate-4.desktop;kate-2.desktop;kate.desktop;
+text/x-csrc=org.kde.kate.desktop;org.kde.kwrite.desktop;
+text/x-python=kitty.desktop;
+application/xml=org.kde.kwrite.desktop;
+x-scheme-handler/discord=vesktop.desktop;
+application/zip=io.github.peazip.PeaZip.desktop;org.kde.ark.desktop;
+application/vnd.microsoft.portable-executable=io.github.peazip.PeaZip.desktop;
+
+[Default Applications]
+application/toml=kate-8.desktop;
+application/x-executable=kate.desktop
+application/x-ms-dos-executable;application/x-wine-extension-msp;application/x-msi;application/x-msdos-program;text/win-bat;=PortProton.desktop
+application/x-msdownload=ru.linux_gaming.PortProton.desktop
+application/x-shellscript=kitty-3.desktop;
+application/x-zerosize=org.kde.kwrite.desktop
+text/css=kate-3.desktop;
+text/plain=org.kde.kate.desktop
+x-scheme-handler/discord=vesktop.desktop
+x-scheme-handler/discord-831593107883032657=discord-831593107883032657.desktop

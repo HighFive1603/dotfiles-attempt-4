@@ -1,0 +1,400 @@
+* {
+border: none;
+border-radius: 10px;  /* Fixed: added 'px' unit */
+font-family: "JetbrainsMono Nerd Font";
+font-size: 10px;
+min-height: 10px;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#keyboard-state {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed: complete border declaration */
+transition: 0.3s;
+}
+
+#keyboard-state:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#network {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#network:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#custom-keybinds {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+color: #b4befe;
+background: #1E1D2F;
+transition: 0.3s;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+}
+
+#cava {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#cava:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#battery {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#battery:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#backlight {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#backlight:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#pulseaudio {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+padding: 8px;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#pulseaudio:hover {
+background: #b4befe;
+color: #1E1D2F;
+}
+
+#pulseaudio.muted {
+color: #57bdcf;
+background: #57bdcf;
+border-bottom: 3px solid #f38ba8;  /* Fixed */
+transition: 0.3s;
+}
+
+#pulseaudio.muted:hover {
+background: #f38ba8;
+color: #57bdcf;
+}
+
+#clock {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#clock:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#disk {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#disk:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#privacy {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#idle_inhibitor {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 15px;
+padding-right: 15px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#idle_inhibitor.activated {
+color: #89b4fa;
+border-bottom: 3px solid #89b4fa;  /* Fixed */
+}
+
+#idle_inhibitor.activated:hover {
+background: #89b4fa;
+color: #1E1D2F;
+}
+
+#idle_inhibitor.deactivated {
+color: #b4befe
+}
+
+#idle_inhibitor.deactivated:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#memory {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+margin-bottom: 0px;
+padding-right: 10px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#memory:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#cpu {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+margin-bottom: 0px;
+padding-right: 10px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#cpu:hover {
+color: #1E1D2F;
+background: #b4befe;
+}
+
+#custom-launcher {
+font-size: 20px;
+margin-top: 10px;
+margin-left: 17px;
+padding-left: 10px;
+padding-right: 5px;
+border-radius: 10px;
+transition: none;
+color: #b4befe;
+background: #1E1D2F;
+transition: 0.3s;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+}
+
+#custom-launcher:hover {
+background: #57bdcf;
+color: #1E1D2F;
+}
+
+#network.disconnected {
+color: #f38ba8;
+background: #1E1D2F;
+border-bottom: 3px solid #f38ba8;  /* Fixed */
+}
+
+#network.disconnected:hover {
+background: #f38ba8;
+color: #1E1D2F;
+}
+
+#custom-power {
+font-size: 15px;
+margin-top: 10px;
+margin-left: 8px;
+margin-right: 17px;
+padding-left: 10px;
+padding-right: 5px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#custom-power:hover {
+background: #57bdcf;
+color: #1E1D2F;
+border-bottom: 3px solid #f38ba8;  /* Fixed */
+}
+
+#workspaces {
+background: #57bdcf;
+margin: 2px 1px 3px 1px;
+padding: 0px 1px;
+border-radius: 15px;
+border: 0px;
+font-weight: bold;
+font-style: normal;
+opacity: 0.75;
+font-size: 16px;
+color: @textcolor1;
+}
+
+#workspaces button.active {
+color: #b4befe;
+background: #1E1D2F;
+border-bottom: 2px solid #b4befe;
+}
+
+#tray {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+padding-right: 10px;
+margin-bottom: 0px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+transition: 0.3s;
+}
+
+#tray:hover {
+background: #b4befe;
+color: #1E1D2F;
+}
+
+#window {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+margin-bottom: 0px;
+padding-right: 10px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;
+}
+
+#window:hover {
+background: #57bdcf;
+color: #1E1D2F;  /* Fixed */
+}
+
+#custom-notification {
+margin-top: 10px;
+margin-left: 8px;
+padding-left: 10px;
+margin-bottom: 0px;
+padding-right: 10px;
+border-radius: 10px;
+transition: none;
+background: #1E1D2F;
+color: #b4befe;
+border-bottom: 3px solid #b4befe;  /* Fixed */
+}
+
+#custom-notification:hover {
+background: #57bdcf;
+color: #1E1D2F;
+}

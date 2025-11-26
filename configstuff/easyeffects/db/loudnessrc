@@ -1,0 +1,6 @@
+[sie][Loudness#0]
+bypass=true
+outputGain=2
+
+[soe][Loudness#0]
+volume=-83

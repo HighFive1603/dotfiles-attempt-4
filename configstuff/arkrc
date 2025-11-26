@@ -1,0 +1,17 @@
+[ExtractDialog]
+1366x768 screen: Window-Maximized=true
+DirHistory[$e]=$HOME/Downloads/
+
+[Extraction]
+closeAfterExtraction=true
+
+[General]
+LockSidebar=true
+ShowSidebar=true
+
+[MainWindow]
+StatusBar=Disabled
+splitterSizes=1233,132
+
+[Viewer]
+StatusBar=Disabled

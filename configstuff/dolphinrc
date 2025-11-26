@@ -1,0 +1,18 @@
+[DetailsMode]
+PreviewSize=32
+
+[ExtractDialog]
+1366x768 screen: Height=768
+1366x768 screen: Width=1366
+DirHistory[$e]=$HOME/archlive/out/
+
+[General]
+Version=202
+ViewPropsTimestamp=2025,8,5,12,21,43.618
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
